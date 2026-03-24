@@ -46,7 +46,7 @@ export function Hero() {
           
           <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold leading-tight mb-6">
             Hi, I'm <br/>
-            <span className="text-gradient">Sachin Bani</span>
+            <span className="text-black dark:text-black">Sachin Bani</span>
           </h1>
           
           <h2 className="text-2xl md:text-3xl font-medium text-foreground/80 mb-4">
