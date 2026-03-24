@@ -1,0 +1,99 @@
+Create a modern, visually striking personal portfolio website for:
+
+Name: Sachin Bani  
+Title: Full Stack Developer | AI Enthusiast  
+Tagline: "Building smart solutions with code and AI"
+
+⚙️ Tech Requirements:
+- Use HTML5, CSS3, and JavaScript (no heavy frameworks, keep it fast)
+- Use CSS variables for theming
+- Implement Dark Mode (default) + Light Mode toggle with smooth transitions
+- Fully responsive (mobile, tablet, desktop)
+- Clean, modular code structure (index.html, styles.css, script.js)
+
+🎨 Design Style:
+- Modern, premium UI (not generic Bootstrap look)
+- Use glassmorphism (blurred cards, subtle transparency)
+- Gradient accents (deep blue, purple, teal)
+- Smooth animations (fade-in, slide-up on scroll)
+- Micro-interactions on buttons and hover
+- Sticky header or floating navbar
+- Subtle background effects (animated gradient or particles)
+- Add parallax scrolling effect in hero or sections
+- Use Google Fonts (Poppins / Inter + JetBrains Mono for code elements)
+
+📌 Sections to Build:
+
+1. HERO SECTION:
+- Large heading: "Sachin Bani"
+- Subtitle: "Full Stack Developer | AI Enthusiast"
+- Tagline text below
+- CTA Buttons:
+  - "Hire Me"
+  - "View Projects"
+- Add animated entrance effects
+- Background: animated gradient or particle effect
+
+2. ABOUT SECTION:
+- Short bio:
+  "I am a passionate Full Stack Developer and AI enthusiast with strong skills in Python, Pandas, and modern web technologies. I enjoy building intelligent systems, analyzing datasets, and creating efficient web applications."
+- Use split layout (text + visual or card style)
+
+3. SKILLS SECTION:
+Categories:
+- Programming: Python
+- Tools: GitHub, VS Code
+- Data Tools: Pandas, NumPy
+
+Display:
+- Interactive cards or animated progress bars
+- Hover animations and icons
+
+4. PROJECTS SECTION:
+Create 3 project cards:
+- Solar Inverter with Voltage Measurement (IoT-based monitoring system)
+- IoT-based Wireless Charging Station for Electric Vehicles
+- Hostel Roommate Finder App
+
+Each card should include:
+- Title
+- Short description
+- Hover effect with slight zoom or glow
+- Placeholder image or icon
+
+5. EXPERIENCE / LEARNING SECTION:
+- Timeline or vertical cards
+- Mention:
+  - Self-learning journey
+  - Hands-on project development
+  - Interest in AI and data analysis
+
+6. CONTACT SECTION:
+- Email (placeholder)
+- GitHub link (placeholder)
+- LinkedIn link (optional)
+- Use icon-based buttons with hover effects
+- Add simple contact form UI (no backend required)
+
+7. FOOTER:
+- Minimal design
+- Text: "© Sachin Bani 2026"
+
+✨ Additional Features:
+- Smooth scrolling navigation
+- Active nav highlight on scroll
+- Scroll-to-top button
+- Section reveal animations (Intersection Observer)
+- Lightweight JS (no heavy libraries)
+- Optimized performance
+
+📁 Output Format:
+- Provide complete code:
+  - index.html
+  - styles.css
+  - script.js
+- Ensure everything works when opened locally
+- Comment code for clarity
+
+⚡ Goal:
+Make the portfolio feel unique, premium, and visually impressive — like a professional developer showcase, not a template.

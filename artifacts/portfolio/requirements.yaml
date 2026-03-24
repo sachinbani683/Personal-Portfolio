@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For premium cinematic scroll animations and micro-interactions"
+  "clsx": "Utility for conditionally joining classNames together"
+  "tailwind-merge": "Utility for merging tailwind classes without style conflicts"
+  "react-hook-form": "For managing the contact form state"
+  "@hookform/resolvers": "For validating form inputs with Zod"
+
+images:
+  - path: "artifacts/portfolio/public/images/hero-bg.png"
+    description: "Cinematic abstract background with deep space navy, glowing purple and teal nebulas, subtle tech geometric patterns, 8k resolution, highly detailed"
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/avatar.png"
+    description: "Stylized premium 3D illustration of a male developer using a laptop, neon teal and purple edge lighting, dark background, professional and futuristic"
+    aspect_ratio: "1:1"
+
+notes:
+  - Pure frontend single-page portfolio
+  - Contact form submissions will be mocked via toast notifications
