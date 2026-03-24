@@ -23,9 +23,9 @@ export function Hero() {
         />
         
         {/* Animated Orbs */}
-        <div className="absolute top-1/4 left-1/4 w-[420px] h-[420px] blob rounded-full z-0" style={{backgroundColor: 'rgba(124,58,237,0.35)'}} />
-        <div className="absolute top-1/3 right-1/4 w-[500px] h-[500px] blob animation-delay-2000 rounded-full z-0" style={{backgroundColor: 'rgba(16,185,129,0.25)'}} />
-        <div className="absolute -bottom-32 left-1/3 w-[560px] h-[560px] blob animation-delay-4000 rounded-full z-0" style={{backgroundColor: 'rgba(59,130,246,0.2)'}} />
+        <div className="absolute top-1/4 left-1/4 w-[420px] h-[420px] blob rounded-full z-0" style={{backgroundColor: 'rgba(0,120,215,0.4)'}} />
+        <div className="absolute top-1/3 right-1/4 w-[500px] h-[500px] blob animation-delay-2000 rounded-full z-0" style={{backgroundColor: 'rgba(245,158,11,0.3)'}} />
+        <div className="absolute -bottom-32 left-1/3 w-[560px] h-[560px] blob animation-delay-4000 rounded-full z-0" style={{backgroundColor: 'rgba(0,170,255,0.22)'}} />
       </div>
 
       <div className="container max-w-7xl mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-12 items-center">

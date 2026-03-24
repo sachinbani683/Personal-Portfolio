@@ -22,8 +22,6 @@ export function Navbar() {
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20)
-
-      // Active section spy
       const sections = navLinks.map(link => link.href.substring(1))
       let current = ""
       for (const section of sections) {
@@ -34,7 +32,6 @@ export function Navbar() {
       }
       setActiveSection(current)
     }
-
     window.addEventListener("scroll", handleScroll)
     return () => window.removeEventListener("scroll", handleScroll)
   }, [])
@@ -63,7 +60,7 @@ export function Navbar() {
           onClick={(e) => { e.preventDefault(); window.scrollTo({top: 0, behavior: 'smooth'}); }}
           className="text-2xl font-display font-bold tracking-tighter"
         >
-          Sachin<span className="text-primary">.</span>Bani
+          Sachin<span className="text-amber-500">.</span>Bani
         </a>
 
         {/* Desktop Nav */}
@@ -82,7 +79,8 @@ export function Navbar() {
                   {activeSection === link.href.substring(1) && (
                     <motion.div
                       layoutId="active-nav"
-                      className="absolute -bottom-1 left-0 right-0 h-0.5 bg-primary rounded-full"
+                      className="absolute -bottom-1 left-0 right-0 h-0.5 rounded-full"
+                      style={{ background: 'linear-gradient(to right, #0078d7, #f59e0b)' }}
                     />
                   )}
                 </button>

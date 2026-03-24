@@ -7,21 +7,24 @@ const timeline = [
     date: "Present",
     description: "Exploring machine learning concepts and analyzing datasets using Python and Pandas. Applying theoretical knowledge to practical datasets.",
     icon: <Cpu className="w-5 h-5 text-white" />,
-    color: "bg-purple-500"
+    color: "bg-amber-500",
+    shadow: "shadow-amber-400/40"
   },
   {
     title: "Hands-on Project Development",
     date: "2023 - Present",
     description: "Built hardware and software projects independently, including IoT smart charging systems and social matching applications.",
     icon: <Briefcase className="w-5 h-5 text-white" />,
-    color: "bg-primary"
+    color: "bg-sky-500",
+    shadow: "shadow-sky-400/40"
   },
   {
     title: "Self-Learning Journey",
     date: "2021 - 2023",
     description: "Dedicated focus on mastering Full Stack technologies, Python programming, and foundational computer science concepts.",
     icon: <GraduationCap className="w-5 h-5 text-white" />,
-    color: "bg-accent"
+    color: "bg-cyan-500",
+    shadow: "shadow-cyan-400/40"
   }
 ]
 
@@ -41,7 +44,7 @@ export function Experience() {
 
         <div className="relative">
           {/* Central Line */}
-          <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-border -translate-x-1/2" />
+          <div className="absolute left-4 md:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-sky-400 via-cyan-400 to-amber-400 -translate-x-1/2 opacity-40" />
 
           {timeline.map((item, index) => {
             const isEven = index % 2 === 0
@@ -56,7 +59,7 @@ export function Experience() {
                       initial={{ scale: 0 }}
                       whileInView={{ scale: 1 }}
                       viewport={{ once: true, margin: "-100px" }}
-                      className={`w-10 h-10 rounded-full ${item.color} shadow-lg shadow-${item.color}/30 flex items-center justify-center border-4 border-background`}
+                      className={`w-10 h-10 rounded-full ${item.color} shadow-lg ${item.shadow} flex items-center justify-center border-4 border-background`}
                     >
                       {item.icon}
                     </motion.div>
@@ -70,7 +73,6 @@ export function Experience() {
                     className={`ml-12 md:ml-0 md:w-1/2 ${isEven ? 'md:pl-16' : 'md:pr-16'}`}
                   >
                     <div className="glass-card p-6 rounded-2xl relative">
-                      {/* Arrow pointer */}
                       <div className={`hidden md:block absolute top-6 w-4 h-4 bg-background border border-border/50 rotate-45 ${isEven ? '-left-2 border-r-0 border-t-0' : '-right-2 border-l-0 border-b-0'}`} />
                       
                       <span className="text-sm font-mono text-primary font-bold mb-2 block">{item.date}</span>

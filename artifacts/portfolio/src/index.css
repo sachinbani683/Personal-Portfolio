@@ -10,33 +10,35 @@
   --font-display: 'Poppins', sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 
-  --color-background: 240 20% 99%;
-  --color-foreground: 240 10% 10%;
+  --color-background: 210 40% 98%;
+  --color-foreground: 215 30% 10%;
 
   --color-card: 0 0% 100%;
-  --color-card-foreground: 240 10% 10%;
+  --color-card-foreground: 215 30% 10%;
 
   --color-popover: 0 0% 100%;
-  --color-popover-foreground: 240 10% 10%;
+  --color-popover-foreground: 215 30% 10%;
 
-  --color-primary: 262 83% 58%;
+  /* Primary: Ocean Blue */
+  --color-primary: 210 100% 45%;
   --color-primary-foreground: 0 0% 100%;
 
-  --color-secondary: 240 10% 96%;
-  --color-secondary-foreground: 240 10% 10%;
+  --color-secondary: 210 30% 94%;
+  --color-secondary-foreground: 215 30% 10%;
 
-  --color-muted: 240 10% 95%;
-  --color-muted-foreground: 240 5% 45%;
+  --color-muted: 210 20% 93%;
+  --color-muted-foreground: 215 15% 45%;
 
-  --color-accent: 158 84% 40%;
+  /* Accent: Warm Amber */
+  --color-accent: 38 95% 52%;
   --color-accent-foreground: 0 0% 100%;
 
-  --color-destructive: 0 84% 60%;
+  --color-destructive: 0 80% 55%;
   --color-destructive-foreground: 0 0% 100%;
 
-  --color-border: 240 10% 90%;
-  --color-input: 240 10% 90%;
-  --color-ring: 262 83% 58%;
+  --color-border: 210 20% 88%;
+  --color-input: 210 20% 88%;
+  --color-ring: 210 100% 45%;
 
   --radius-sm: 0.25rem;
   --radius-md: 0.5rem;
@@ -47,64 +49,64 @@
 }
 
 :root {
-  --background: 240 20% 99%;
-  --foreground: 240 10% 10%;
+  --background: 210 40% 98%;
+  --foreground: 215 30% 10%;
 
   --card: 0 0% 100%;
-  --card-foreground: 240 10% 10%;
+  --card-foreground: 215 30% 10%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 240 10% 10%;
+  --popover-foreground: 215 30% 10%;
 
-  --primary: 262 83% 58%;
+  --primary: 210 100% 45%;
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 240 10% 96%;
-  --secondary-foreground: 240 10% 10%;
+  --secondary: 210 30% 94%;
+  --secondary-foreground: 215 30% 10%;
 
-  --muted: 240 10% 95%;
-  --muted-foreground: 240 5% 45%;
+  --muted: 210 20% 93%;
+  --muted-foreground: 215 15% 45%;
 
-  --accent: 158 84% 40%;
+  --accent: 38 95% 52%;
   --accent-foreground: 0 0% 100%;
 
-  --destructive: 0 84% 60%;
+  --destructive: 0 80% 55%;
   --destructive-foreground: 0 0% 100%;
 
-  --border: 240 10% 90%;
-  --input: 240 10% 90%;
-  --ring: 262 83% 58%;
+  --border: 210 20% 88%;
+  --input: 210 20% 88%;
+  --ring: 210 100% 45%;
 }
 
-/* DARK MODE — Deep Indigo + Emerald */
+/* DARK MODE — Deep Ocean Night */
 .dark {
-  --background: 238 35% 6%;
-  --foreground: 240 20% 92%;
+  --background: 218 40% 5%;
+  --foreground: 210 25% 90%;
 
-  --card: 240 30% 10%;
-  --card-foreground: 240 20% 92%;
+  --card: 218 35% 9%;
+  --card-foreground: 210 25% 90%;
 
-  --popover: 238 35% 6%;
-  --popover-foreground: 240 20% 75%;
+  --popover: 218 40% 5%;
+  --popover-foreground: 210 20% 70%;
 
-  --primary: 262 90% 68%;
+  --primary: 210 100% 58%;
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 240 25% 14%;
-  --secondary-foreground: 240 20% 92%;
+  --secondary: 218 30% 13%;
+  --secondary-foreground: 210 25% 90%;
 
-  --muted: 240 25% 14%;
-  --muted-foreground: 240 10% 55%;
+  --muted: 218 30% 13%;
+  --muted-foreground: 215 12% 52%;
 
-  --accent: 158 72% 48%;
+  --accent: 38 100% 58%;
   --accent-foreground: 0 0% 100%;
 
-  --destructive: 0 62% 35%;
+  --destructive: 0 65% 38%;
   --destructive-foreground: 0 0% 100%;
 
-  --border: 240 20% 18%;
-  --input: 240 20% 18%;
-  --ring: 262 90% 68%;
+  --border: 218 25% 16%;
+  --input: 218 25% 16%;
+  --ring: 210 100% 58%;
 }
 
 @layer base {
@@ -125,47 +127,49 @@
 
 @layer utilities {
   .glass {
-    background-color: rgba(255, 255, 255, 0.07);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.08);
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    box-shadow: 0 4px 32px rgba(0, 80, 180, 0.06);
   }
 
   .dark .glass {
-    background-color: rgba(20, 14, 50, 0.45);
-    border-color: rgba(255, 255, 255, 0.08);
+    background-color: rgba(5, 18, 40, 0.50);
+    border-color: rgba(100, 180, 255, 0.10);
   }
 
   .glass-card {
-    background-color: rgba(255, 255, 255, 0.07);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.08);
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    box-shadow: 0 4px 32px rgba(0, 80, 180, 0.06);
     transition: all 0.3s ease;
   }
 
   .dark .glass-card {
-    background-color: rgba(20, 14, 50, 0.45);
-    border-color: rgba(255, 255, 255, 0.08);
+    background-color: rgba(5, 18, 40, 0.50);
+    border-color: rgba(100, 180, 255, 0.10);
   }
 
   .glass-card:hover {
-    background-color: rgba(255, 255, 255, 0.12);
-    box-shadow: 0 0 28px rgba(124, 58, 237, 0.2);
-    border-color: rgba(124, 58, 237, 0.3);
+    background-color: rgba(255, 255, 255, 0.14);
+    box-shadow: 0 0 32px rgba(0, 120, 220, 0.18), 0 0 0 1px rgba(0, 120, 220, 0.2);
+    border-color: rgba(0, 120, 220, 0.25);
+    transform: translateY(-2px);
   }
 
   .dark .glass-card:hover {
-    background-color: rgba(30, 20, 70, 0.55);
-    box-shadow: 0 0 30px rgba(167, 100, 255, 0.25);
-    border-color: rgba(167, 100, 255, 0.25);
+    background-color: rgba(5, 25, 55, 0.60);
+    box-shadow: 0 0 36px rgba(30, 140, 255, 0.20), 0 0 0 1px rgba(30, 140, 255, 0.18);
+    border-color: rgba(30, 140, 255, 0.22);
+    transform: translateY(-2px);
   }
 
   .text-gradient {
     @apply bg-clip-text text-transparent;
-    background-image: linear-gradient(135deg, #7c3aed, #3b82f6, #10b981);
+    background-image: linear-gradient(135deg, #0078d7, #00aaff, #f59e0b);
   }
 
   .blob {
@@ -173,13 +177,13 @@
     border-radius: 9999px;
     mix-blend-mode: multiply;
     filter: blur(110px);
-    opacity: 0.65;
-    animation: blob 8s infinite;
+    opacity: 0.55;
+    animation: blob 9s infinite;
   }
 
   .dark .blob {
     mix-blend-mode: screen;
-    opacity: 0.5;
+    opacity: 0.45;
   }
 
   .animation-delay-2000 {
@@ -193,11 +197,11 @@
 
 @keyframes blob {
   0%   { transform: translate(0px, 0px) scale(1); }
-  33%  { transform: translate(35px, -55px) scale(1.12); }
-  66%  { transform: translate(-25px, 25px) scale(0.88); }
+  33%  { transform: translate(30px, -50px) scale(1.1); }
+  66%  { transform: translate(-25px, 22px) scale(0.9); }
   100% { transform: translate(0px, 0px) scale(1); }
 }
 
 .animate-blob {
-  animation: blob 8s infinite;
+  animation: blob 9s infinite;
 }

@@ -9,13 +9,13 @@ export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
 const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
   ({ className, variant = "default", size = "default", ...props }, ref) => {
     const variants = {
-      default: "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg shadow-primary/25",
+      default: "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg shadow-primary/20",
       destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90",
-      outline: "border-2 border-primary/20 bg-background hover:bg-primary/10 text-foreground hover:border-primary/50",
+      outline: "border-2 border-primary/25 bg-transparent hover:bg-primary/10 text-foreground hover:border-primary/60 hover:text-primary",
       secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
-      ghost: "hover:bg-accent hover:text-accent-foreground",
+      ghost: "hover:bg-secondary text-foreground",
       link: "text-primary underline-offset-4 hover:underline",
-      gradient: "bg-gradient-to-r from-primary to-accent text-white shadow-lg shadow-primary/25 hover:shadow-primary/40 hover:-translate-y-0.5"
+      gradient: "bg-gradient-to-r from-sky-500 via-blue-600 to-amber-500 text-white shadow-lg shadow-blue-500/20 hover:shadow-blue-500/35 hover:-translate-y-0.5 hover:brightness-110"
     }
 
     const sizes = {

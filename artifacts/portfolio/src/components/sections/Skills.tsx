@@ -6,19 +6,22 @@ const skills = [
     title: "Programming",
     icon: <Code className="w-8 h-8 text-primary" />,
     items: ["Python", "JavaScript/TypeScript", "HTML/CSS", "C++"],
-    gradient: "from-blue-500/20 to-primary/20"
+    gradient: "from-sky-400/25 to-blue-600/25",
+    glow: "rgba(0,120,215,0.18)"
   },
   {
     title: "Data & AI",
     icon: <Database className="w-8 h-8 text-accent" />,
     items: ["Pandas", "NumPy", "Machine Learning", "Data Analysis"],
-    gradient: "from-accent/20 to-teal-500/20"
+    gradient: "from-amber-400/25 to-orange-400/25",
+    glow: "rgba(245,158,11,0.18)"
   },
   {
     title: "Tools & Frameworks",
-    icon: <Wrench className="w-8 h-8 text-purple-500" />,
+    icon: <Wrench className="w-8 h-8 text-cyan-500" />,
     items: ["React", "Node.js", "Git/GitHub", "VS Code", "IoT"],
-    gradient: "from-purple-500/20 to-pink-500/20"
+    gradient: "from-cyan-400/25 to-sky-400/25",
+    glow: "rgba(0,200,255,0.18)"
   }
 ]
 
@@ -48,7 +51,7 @@ export function Skills() {
               transition={{ delay: index * 0.1 }}
               className="glass-card p-8 rounded-2xl relative overflow-hidden group"
             >
-              <div className={`absolute top-0 right-0 w-32 h-32 bg-gradient-to-br ${skill.gradient} blur-3xl rounded-full opacity-50 group-hover:opacity-100 transition-opacity`} />
+              <div className={`absolute top-0 right-0 w-36 h-36 bg-gradient-to-br ${skill.gradient} blur-3xl rounded-full opacity-60 group-hover:opacity-100 transition-opacity duration-500`} />
               
               <div className="bg-background/80 w-16 h-16 rounded-xl flex items-center justify-center mb-6 shadow-sm border border-border/50 relative z-10">
                 {skill.icon}
@@ -59,7 +62,7 @@ export function Skills() {
               <ul className="space-y-3 relative z-10">
                 {skill.items.map((item) => (
                   <li key={item} className="flex items-center gap-2">
-                    <div className="w-1.5 h-1.5 rounded-full bg-primary/70" />
+                    <div className="w-1.5 h-1.5 rounded-full bg-primary/80" />
                     <span className="text-foreground/80 font-medium">{item}</span>
                   </li>
                 ))}
