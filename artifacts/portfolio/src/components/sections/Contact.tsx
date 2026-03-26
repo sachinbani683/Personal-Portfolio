@@ -84,23 +84,23 @@ export function Contact() {
                   </div>
                 </a>
                 
-                <a href="#" target="_blank" rel="noreferrer" className="flex items-center gap-4 group">
+                <a href="https://github.com/sachinbani683" target="_blank" rel="noreferrer" className="flex items-center gap-4 group">
                   <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center group-hover:bg-foreground group-hover:text-background transition-colors duration-300">
                     <Github className="w-5 h-5" />
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">GitHub</p>
-                    <p className="font-medium group-hover:text-foreground transition-colors">github.com/sachinbani</p>
+                    <p className="font-medium group-hover:text-foreground transition-colors">github.com/sachinbani683</p>
                   </div>
                 </a>
 
-                <a href="#" target="_blank" rel="noreferrer" className="flex items-center gap-4 group">
+                <a href="https://www.linkedin.com/in/sachin-bani-b70873310" target="_blank" rel="noreferrer" className="flex items-center gap-4 group">
                   <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
                     <Linkedin className="w-5 h-5" />
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">LinkedIn</p>
-                    <p className="font-medium group-hover:text-blue-600 transition-colors">linkedin.com/in/sachinbani</p>
+                    <p className="font-medium group-hover:text-blue-600 transition-colors">linkedin.com/in/sachin-bani-b70873310</p>
                   </div>
                 </a>
               </div>
